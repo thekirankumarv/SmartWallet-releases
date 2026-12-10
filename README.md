@@ -127,6 +127,7 @@ If **Play Protect** says *App blocked to protect your device* (it checks apps th
 - Regular or FD-backed cards
 - **Pay bill** is a transfer from your bank, so the bill isn't counted as spending twice
 - Spending past the available credit is blocked
+- **Real balance:** pick the bank you pay your cards from and see its balance minus everything your cards still owe. One tap switches between Bank and After cards, and ⓘ shows the sum card by card
 
 ### 🏠 Loans
 - Outstanding amount, % repaid and expected payoff month
@@ -241,6 +242,10 @@ If **Play Protect** says *App blocked to protect your device* (it checks apps th
   <img src="screenshots/25-loans.png" width="200" alt="Loans and pay-extra planner" />
   <img src="screenshots/26-account-history.png" width="200" alt="Account history" />
 </p>
+<p>
+  <img src="screenshots/51-real-balance.png" width="200" alt="Real balance after card dues" />
+  <img src="screenshots/52-real-balance-math.png" width="200" alt="How real balance is calculated" />
+</p>
 
 ### Reminders, tags & privacy
 <p>
@@ -350,6 +355,12 @@ Your phone reads the question and matches each word to your categories, subcateg
 <summary><b>What is net worth, and what are assets and owed?</b></summary>
 
 **Net worth = assets − owed.** Assets are the balances of your bank, cash, wallet, fixed deposit and your own account types like gold. Owed (liabilities) is what you still have to pay back: what's left on each loan and the unpaid amount on each credit card. Your card limit never counts. Example: bank 80,000 + cash 5,000 + FD 50,000 = 1,35,000 assets; car loan 40,000 + card bill 15,000 = 55,000 owed; net worth = 80,000.
+</details>
+
+<details>
+<summary><b>What is Real balance?</b></summary>
+
+Your bank may show 20,000, but if your credit cards already owe 10,000, that money will go to the card bills. On Accounts, tap **See your real balance**, pick the bank you pay your cards from and tick the cards to count. Tap **After cards** to see what's really free: bank 20,000 − card dues 10,000 = 10,000. Tap ⓘ for the sum card by card. The whole unpaid amount is taken off, including last month's bill if it isn't paid yet. It's different from Safe to spend per day on Home, which works from your budget.
 </details>
 
 <details>
