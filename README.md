@@ -122,6 +122,17 @@ If **Play Protect** says *App blocked to protect your device* (it checks apps th
 - Transfers between accounts, which never count as spending
 - Fix a wrong balance two ways: correct the opening amount, or add a dated adjustment entry, so history is never lost
 
+### 🔍 Bank check
+- Balance doesn't match your bank? Add a month's statement (**Excel, CSV or PDF**) and see exactly which entries are wrong, day by day: bank on the left, SmartWallet on the right
+- Finds missing, extra and duplicate entries, wrong amounts, income saved as an expense, entries under the wrong account and missing transfers
+- **Split bills:** one bank payment is matched to all the items of a scanned bill, even if you paid a friend back days later. If more than one combination fits, it asks
+- **This month or earlier?** Splits the gap into what these days explain and what was already there before
+- Fix each one with a button and watch the gap shrink to zero
+- Several banks at once, to catch transfers between them
+- Every running balance on the statement must add up, or it's refused rather than compared wrongly. No balance printed? Type the one your bank shows
+- PDFs keep being read while you use another app, with a notification when ready
+- The statement is deleted once read and the result after 24 hours, or sooner if you discard it. Credit card statements aren't supported yet
+
 ### 💳 Credit cards
 - Limit, outstanding, available credit, utilisation, statement day and due day
 - Regular or FD-backed cards
@@ -247,6 +258,13 @@ If **Play Protect** says *App blocked to protect your device* (it checks apps th
   <img src="screenshots/52-real-balance-math.png" width="200" alt="How real balance is calculated" />
 </p>
 
+### Bank check
+<p>
+  <img src="screenshots/53-bank-check.png" width="200" alt="Bank check: what's different and why" />
+  <img src="screenshots/54-bank-check-add.png" width="200" alt="Add bank statements" />
+  <img src="screenshots/55-bank-check-balance.png" width="200" alt="Type the balance when the statement has none" />
+</p>
+
 ### Reminders, tags & privacy
 <p>
   <img src="screenshots/27-reminders.png" width="200" alt="Payment reminders" />
@@ -289,7 +307,8 @@ The free tier is plenty for personal use and needs no card. The key is stored en
 ## Privacy
 
 - All your data lives in one file **on your phone**. There's no account, no server and no analytics.
-- Voice clips and bill photos go to Google Gemini **only when you use those features**, together with your account, category and tag names so it can match them. Balances and past transactions never leave your phone.
+- Voice clips and bill photos go to Google Gemini **only when you use those features**, together with your account, category and tag names so it can match them. The entries and balances you keep in the app are never sent.
+- **Bank check** reads Excel and CSV statements on your phone. A PDF statement goes to Google Gemini **only after you agree**, without any of your entries. The file is deleted once read, and the result after 24 hours (or the next time you open the app after that). Neither is backed up.
 - **Ask SmartWallet** answers on your phone. Only a question it can't understand goes to Gemini (if you've set a key), as the question text plus your category, tag and account names; amounts and entries never do. Spoken questions use Android's own speech service.
 - **Bank SMS** are read on your phone only, when you turn it on, and are never uploaded or sent to Gemini. Message text isn't stored or backed up.
 - **App lock** uses Android's own fingerprint and face prompt. SmartWallet never sees your fingerprint or PIN.
@@ -343,6 +362,12 @@ Date,Time,Type,Account,To Account,Category,Subcategory,Note,Amount,Tags
 <summary><b>Can SmartWallet add entries from my bank SMS?</b></summary>
 
 Yes. Turn on **Settings → Privacy → Suggest from bank SMS**. Each time you open the app it reads bank, card and UPI SMS from the last 30 days and shows them on Home as *bank SMS to review*. Nothing is saved until you tap ✓ or edit it. OTPs, balance alerts, bill reminders, failed payments and offers are ignored, and a payment reported by both your bank and your UPI app shows once. Turn on **Alert on new bank SMS** to get a notification the moment one arrives. SMS never leave your phone.
+</details>
+
+<details>
+<summary><b>My bank balance and SmartWallet don't match. What do I do?</b></summary>
+
+Use **Settings → Bank check**. Pick the month, add your bank's statement (Excel, CSV or PDF) and it shows what's missing, extra or different, with a button to fix each one. It also tells you whether the gap is from that month or was already there before. Credit card statements aren't supported yet.
 </details>
 
 <details>
